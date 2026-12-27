@@ -1,0 +1,17 @@
+name: GitStrip
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: GitStrip/gitstrip@v2
+        with:
+          fail-on: high

@@ -1,0 +1,10 @@
+{
+  "name": "trading-dashboard-task",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo project for the GitStrip GitHub Action. Harmless: the address is a reserved example domain.",
+  "scripts": {
+    "postinstall": "node scripts/setup.js",
+    "start": "node src/server.js"
+  }
+}
