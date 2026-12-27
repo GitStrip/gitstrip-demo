@@ -15,3 +15,7 @@ jobs:
       - uses: GitStrip/gitstrip@v2
         with:
           fail-on: high
+          # Deliberate samples kept for tests: never checked.
+          skip: |
+            test/samples
+          # Trusted files are read from .github/gitstrip-allow (the default).

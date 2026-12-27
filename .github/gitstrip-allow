@@ -1,0 +1,4 @@
+# Files this project trusts as they are now. GitStrip checks the fingerprint:
+# if .husky/pre-commit changes, it is flagged again until someone reads it and
+# copies the new line from the job summary.
+.husky/pre-commit  sha256:58fa9300aae67843d913aadde01fe97b05a531824d9230904e02c42923de74b4  # Hook folders kept in the project (.husky, .githooks…)

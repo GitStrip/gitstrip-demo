@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lints the files you are about to commit (lint-staged). A normal project hook,
+# trusted in .github/gitstrip-allow.
+npx lint-staged
